@@ -15,6 +15,10 @@ I not execute the [Square root](https://en.wikipedia.org/wiki/Square_root).
 
 
 
+
+
+
+
 # Welcome to the Repetier-Firmware wiki!
 
 3 Jul 2019 - Configuration
