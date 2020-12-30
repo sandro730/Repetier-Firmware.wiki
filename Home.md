@@ -1,8 +1,12 @@
-# Welcome to the Repetier-Firmware Distortio Circle
+# Welcome to the sandro730\Repetier-Firmware
 
-![Circle](https://cramster-image.s3.amazonaws.com/definitions/DC-2464V2.png)
+# Distortio Circle
 
-![Fornule](https://cramster-image.s3.amazonaws.com/definitions/DC-2464V4.png)
+### Repository : [DistortionCircular](https://github.com/sandro730/Repetier-Firmware/tree/DistortionCircular)
+
+![Circle](https://github.com/sandro730/Repetier-Firmware/blob/DistortionCircular/mydoc/DC-2464V2.png)
+
+![Fornule](https://github.com/sandro730/Repetier-Firmware/blob/DistortionCircular/mydoc/DC-2464V4.png)
 
 For simplified the calculation of cpu i simplified it works this way.
 
@@ -10,23 +14,26 @@ For simplified the calculation of cpu i simplified it works this way.
 
 I not execute the [Square root](https://en.wikipedia.org/wiki/Square_root).
 
+# NOTES
 
+### Scaling/size issues in delta printers
 
+**Delta Diagonal Rodcorrection**
 
+New DELTA_DIAGONAL_ROD = measured_length_teoric / measured_length_real * Original DELTA_DIAGONAL_ROD
 
+### Delta Calibration
 
+For calibrate the Printer Delta
 
+[WizardDelta](https://escher3d.com/pages/wizards/wizarddelta.php)
 
+### Test use the TEMP_GAIN
 
+`
+/** WIth value 1 you can adjust measured temperature into temp = measured * gain + bias. */
+/* Default is bias=0 and gain=1 */
+#define TEMP_GAIN 1
+`
 
-# Welcome to the Repetier-Firmware wiki!
-
-3 Jul 2019 - Configuration
-
-[Configuration.h](https://github.com/sandro730/Repetier-Firmware/blob/1a2fc85c1183617d8b584be9d5f062d40bf222ad/src/ArduinoAVR/Repetier/Configuration.h)
-
-Last Configuration
-
-[Configuration.h](https://github.com/sandro730/Repetier-Firmware/blob/MyMaster/src/ArduinoAVR/Repetier/Configuration.h)
-
-
+I set TEMP_GAIN 1 and it turned off the bed heating.
