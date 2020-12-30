@@ -28,6 +28,8 @@ For calibrate the Printer Delta
 
 [WizardDelta](https://escher3d.com/pages/wizards/wizarddelta.php)
 
+Support call [autoleveling-automatic-correction-distortion-correction](https://forum.repetier.com/discussion/8347/autoleveling-automatic-correction-distortion-correction#latest)
+
 ### Test use the TEMP_GAIN
 
 ```
