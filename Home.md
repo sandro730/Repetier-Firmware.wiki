@@ -30,10 +30,11 @@ For calibrate the Printer Delta
 
 ### Test use the TEMP_GAIN
 
-`
-/** WIth value 1 you can adjust measured temperature into temp = measured * gain + bias. */
-/* Default is bias=0 and gain=1 */
+```
+/* WIth value 1 you can adjust measured temperature */
+/* into temp = measured * gain + bias.              */
+/* Default is bias=0 and gain=1                     */
 #define TEMP_GAIN 1
-`
+```
 
 I set TEMP_GAIN 1 and it turned off the bed heating.
