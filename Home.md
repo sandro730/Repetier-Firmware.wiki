@@ -35,15 +35,15 @@ Support call [autoleveling-automatic-correction-distortion-correction](https://f
 Temperatures recorded with multimeter probe
 
 ```
-Set Host - Host - T.C.
-100      - 100  - 94/95
-150      - 149  - 141/142
-200      - 199  - 185/186
-220      - 218  - 200/201
-240      - 237  - 214/215
-250      - 247  - 222/223
-260      - 256  - 229/230
-270      - 265  - 244/245
+Set Host - Host - T.C.      - New T.C.
+100      - 100  - 94/95     - 
+150      - 149  - 141/142   - 
+200      - 199  - 185/186   - 
+220      - 218  - 200/201   - 
+240      - 237  - 214/215   - 
+250      - 247  - 222/223   - 
+260      - 256  - 229/230   - 
+270      - 265  - 244/245   - 
 ```
 
 ```
