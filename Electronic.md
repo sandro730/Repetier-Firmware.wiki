@@ -15,14 +15,14 @@
 Electrical Specification
 
 
-| Manufacturer Part Number | 17HS16-2004S1    |    | Physical Specification     ||     | Connection                               |||||
-| ---                      | ---              |--- | ---             | ---       | --- | ---             | ---   | ---   | --- | ---  |
-| Motor Type               | Bipolar Stepper  |    | Frame Size      | 42 x 42mm |     | Wire Color      | Black | Green | Red | Blue |
-| Step Angle               | 1.8°             |    | Body Length     | 40mm      |     | Board Connector |     A |     C |   B |    D |
-| Holding Torque           | 45Ncm(63.7oz.in) |    | Shaft Diameter  | D 5mm     |
-| Rated Current/phase      | 2A               |    | Shaft Length    | 23mm      |
-| Phase Resistance         | 1.1ohms          |    | D-cut Length    | 21mm      |
-| Recommended Voltage      | 12-24V           |    | Number of Leads | 4         |
+| Manufacturer Part Number | 17HS16-2004S1    |    | Physical Specification     ||     | Connection                  ||
+| ---                      | ---              |--- | ---             | ---       | --- | ---        | ---             |
+| Motor Type               | Bipolar Stepper  |    | Frame Size      | 42 x 42mm |     | Wire Color | Board Connector |
+| Step Angle               | 1.8°             |    | Body Length     | 40mm      |     | Black      | A               |
+| Holding Torque           | 45Ncm(63.7oz.in) |    | Shaft Diameter  | D 5mm     |     | Green      | C               |
+| Rated Current/phase      | 2A               |    | Shaft Length    | 23mm      |     | Red        | B               |
+| Phase Resistance         | 1.1ohms          |    | D-cut Length    | 21mm      |     | Blue       | D               |
+| Recommended Voltage      | 12-24V           |    | Number of Leads | 4         |     
 | Inductance               | 2.6mH±20%(1KHz)  |    | Lead Length     | 1000mm    |
 |                          |                  |    | Weight          | 310g      |
 
