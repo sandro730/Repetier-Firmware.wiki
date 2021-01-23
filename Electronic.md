@@ -14,31 +14,18 @@
 
 Electrical Specification
 
-| Manufacturer Part Number | 17HS16-2004S1    |
-| ---                      | ---              |
-| Motor Type               | Bipolar Stepper  |
-| Step Angle               | 1.8°             |
-| Holding Torque           | 45Ncm(63.7oz.in) |
-| Rated Current/phase      | 2A               |
-| Phase Resistance         | 1.1ohms          |
-| Recommended Voltage      | 12-24V           |
-| Inductance               | 2.6mH±20%(1KHz)  |
 
-| Physical Specification ||
-| ---             | ---       |
-| Frame Size      | 42 x 42mm |
-| Body Length     | 40mm      |
-| Shaft Diameter  | D 5mm     |
-| Shaft Length    | 23mm      |
-| D-cut Length    | 21mm      |
-| Number of Leads | 4         |
-| Lead Length     | 1000mm    |
-| Weight          | 310g      |
+| Manufacturer Part Number | 17HS16-2004S1    |    | Physical Specification     ||     | Connection                               |||||
+| ---                      | ---              |--- | ---             | ---       | --- | ---             | ---   | ---   | --- | ---  |
+| Motor Type               | Bipolar Stepper  |    | Frame Size      | 42 x 42mm |     | Wire Color      | Black | Green | Red | Blue |
+| Step Angle               | 1.8°             |    | Body Length     | 40mm      |     | Board Connector |     A |     C |   B |    D |
+| Holding Torque           | 45Ncm(63.7oz.in) |    | Shaft Diameter  | D 5mm     |
+| Rated Current/phase      | 2A               |    | Shaft Length    | 23mm      |
+| Phase Resistance         | 1.1ohms          |    | D-cut Length    | 21mm      |
+| Recommended Voltage      | 12-24V           |    | Number of Leads | 4         |
+| Inductance               | 2.6mH±20%(1KHz)  |    | Lead Length     | 1000mm    |
+|                          |                  |    | Weight          | 310g      |
 
-| Connection |||||
-| ---             | ---   | ---   | --- | ---  |
-| Wire Color      | Black | Green | Red | Blue |
-| Board Connector |     A |     C |   B |    D |
 
 ***
 
