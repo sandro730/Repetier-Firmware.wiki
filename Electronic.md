@@ -39,10 +39,17 @@ Motor Extruder - Rcs = R100 = 0.1 hom
 
 <img src="https://github.com/sandro730/Repetier-Firmware/blob/MyMaster/mydocs/images/A4988_Stepper_Motor_Driver_Carrier_rcs.jpg" alt="A4988 Stepper Motor Driver Carrier rcs" title="A4988 Stepper Motor Driver Carrier rcs" width="20%" height="20%"/>
 
-
 **Ramps 1.4**
 
+<img src="https://github.com/sandro730/Repetier-Firmware/blob/MyMaster/mydocs/images/Ramps_v1.4_ArduinoMega_Connectors.png" alt="Ramps v1.4 ArduinoMega Connectors" title="Ramps v1.4 ArduinoMega Connectors" width="25%" height="25%"/>
+
+<img src="https://github.com/sandro730/Repetier-Firmware/blob/MyMaster/mydocs/images/Ramps_v1.4_Schematic.png" alt="Ramps v1.4 Schematic" title="Ramps v1.4 Schematic" width="25%" height="25%"/>
+
 **Arduino Mega 2560 REV3**
+
+<img src="https://github.com/sandro730/Repetier-Firmware/blob/MyMaster/mydocs/images/atmega2560v3_cpu.png" alt="atmega2560v3_cpu" title="atmega2560v3_cpu" width="20%" height="20%"/>
+
+<img src="https://github.com/sandro730/Repetier-Firmware/blob/MyMaster/mydocs/images/atmega2560v3.png" alt="atmega2560v3" title="atmega2560v3" width="25%" height="25%"/>
 
 
 
