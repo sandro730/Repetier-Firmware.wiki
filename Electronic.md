@@ -14,24 +14,30 @@
 
 Electrical Specification
 
-
 | Manufacturer Part Number | 17HS16-2004S1    |    | Physical Specification     ||     | Connection                  ||
 | ---                      | ---              |--- | ---             | ---       | --- | ---        | ---             |
 | Motor Type               | Bipolar Stepper  |    | Frame Size      | 42 x 42mm |     | Wire Color | Board Connector |
 | Step Angle               | 1.8°             |    | Body Length     | 40mm      |     | Black      | A               |
-| Holding Torque           | 45Ncm(63.7oz.in) |    | Shaft Diameter  | D 5mm     |     | Green      | C               |
+| Holding Torque           | 45Ncm(63.7oz.in) |    | Shaft Diameter  | 5mm       |     | Green      | C               |
 | Rated Current/phase      | 2A               |    | Shaft Length    | 23mm      |     | Red        | B               |
 | Phase Resistance         | 1.1ohms          |    | D-cut Length    | 21mm      |     | Blue       | D               |
-| Recommended Voltage      | 12-24V           |    | Number of Leads | 4         |     
-| Inductance               | 2.6mH±20%(1KHz)  |    | Lead Length     | 1000mm    |
-|                          |                  |    | Weight          | 310g      |
-
+| Recommended Voltage      | 12-24V           |    | Number of Leads | 4         |     |            |                 |
+| Inductance               | 2.6mH±20%(1KHz)  |    | Lead Length     | 1000mm    |     |            |                 |
+|                          |                  |    | Weight          | 310g      |     |            |                 |
 
 ***
 
-Pololu a4988 Green
+**Pololu a4988 Green**
 
-Pololu a4988 Red
+Motor Axis X Y Z - Rcs = R100 = 0.1 hom
+
+**Pololu a4988 Red**
+
+Motor Extruder - Rcs = R100 = 0.1 hom
+
+<img src="https://github.com/sandro730/Repetier-Firmware/blob/MyMaster/mydocs/images/pololu_formule_calculate_vref.jpg" alt="pololu formule calculate vref" title="pololu formule calculate vref" width="20%" height="20%"/>
+
+<img src="https://github.com/sandro730/Repetier-Firmware/blob/MyMaster/mydocs/images/A4988_Stepper_Motor_Driver_Carrier_rcs.jpg" alt="A4988 Stepper Motor Driver Carrier rcs" title="A4988 Stepper Motor Driver Carrier rcs" width="20%" height="20%"/>
 
 
 **Ramps 1.4**
